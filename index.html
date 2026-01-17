@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RoboCourier – Smart Indoor Delivery Robot</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+
+<body class="theme-light">
+<div class="page">
+
+  <!-- Header -->
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark">
+          <div class="logo-inner">RC</div>
+        </div>
+        <div>
+          <div class="logo-text-main">RoboCourier</div>
+          <div class="logo-text-sub">Smart Delivery Robot</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="#overview" class="nav-link">Overview</a>
+        <a href="#features" class="nav-link">Key features</a>
+        <a href="#how-it-works" class="nav-link">How it works</a>
+        <a href="#gallery" class="nav-link">Gallery</a>
+        <a href="#demo" class="nav-link">Demo</a>
+        <a href="#specs" class="nav-link">Tech specs</a>
+        <a href="#impact" class="nav-link">Impact</a>
+        <a href="login.html" class="nav-link">Login</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main>
+    <section id="overview" class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="pill">
+            <span class="pill-dot"></span>
+            Indoor office delivery • Autonomous robot • Secure portal
+          </div>
+
+          <h1 class="hero-title">
+            <span class="hero-gradient">Autonomous courier</span><br />
+            for single-floor smart offices.
+          </h1>
+
+          <p class="hero-subtitle">
+            RoboCourier replaces manual, repetitive document runs with an
+            indoor delivery robot that navigates your office, verifies
+            receivers via QR codes and logs every task in real time.
+          </p>
+
+          <div class="hero-badges">
+            <span class="hero-badge">Single-floor optimized</span>
+            <span class="hero-badge">Secure handover</span>
+            <span class="hero-badge">Mobile + Web tools</span>
+          </div>
+
+          <div class="hero-actions">
+            <a href="#how-it-works" class="btn-primary">See delivery flow →</a>
+            <a href="#specs" class="btn-ghost">View technical details</a>
+          </div>
+
+          <div class="hero-meta">
+            <div class="hero-meta-group">
+              <div class="hero-meta-label">Designed for</div>
+              <div class="hero-meta-value">Universities & smart offices</div>
+            </div>
+            <div class="hero-meta-group">
+              <div class="hero-meta-label">Workload</div>
+              <div class="hero-meta-value">Micro-logistics & documents</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-media" aria-hidden="true">
+          <div class="hero-device">
+            <div class="hero-device-inner">
+              <div>
+                <div class="device-left-title">RoboCourier • Live status</div>
+                <div class="device-left-main">Office <span>Delivery</span> in progress</div>
+                <div class="device-chip-row">
+                  <span class="chip">Room 508 → Room 523</span>
+                  <span class="chip">QR-locked payload</span>
+                  <span class="chip">Real-time tracking</span>
+                </div>
+                <div class="device-meter">
+                  <div class="device-meter-fill"></div>
+                </div>
+                <div class="device-stat-row">
+                  <div>
+                    <div class="device-stat-label">ETA</div>
+                    <div class="device-stat-value">01:42 min</div>
+                  </div>
+                  <div>
+                    <div class="device-stat-label">Status</div>
+                    <div class="device-stat-value">Navigating to receiver</div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="device-robot">
+                <div class="robot-disc">
+                  <div class="robot-eye"></div>
+                  <div class="robot-glow-ring"></div>
+                </div>
+                <div class="robot-shadow"></div>
+                <div class="device-tag">
+                  <span><span class="device-tag-dot"></span> Robot&nbsp;01 · Online</span>
+                  <span class="device-badge">AMCL • SLAM • ROS</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="hero-orbit"></div>
+            <div class="hero-orbit"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Key features -->
+    <section id="features">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Key features</div>
+            <h2 class="section-title">Designed for real offices, not just labs.</h2>
+          </div>
+          <p class="section-desc">
+            A compact, easy-to-deploy system for secure, contactless,
+            single-floor deliveries with simple mobile and web tools.
+          </p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <div class="card-label">01 • Office-ready navigation</div>
+            <h3 class="card-title">Single-floor, room-based routes</h3>
+            <p class="card-body">Reliable room-to-room routing for single-floor buildings.</p>
+            <div class="card-tag-row">
+              <span class="card-tag">Room routing</span>
+              <span class="card-tag">Collision-aware</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-label">02 • Secure handover</div>
+            <h3 class="card-title">QR-locked delivery box</h3>
+            <p class="card-body">One-time QR codes secure each handover so items are released only to the intended receiver.</p>
+            <div class="card-tag-row">
+              <span class="card-tag">One-time QR</span>
+              <span class="card-tag">Secure box</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-label">03 • Digital ecosystem</div>
+            <h3 class="card-title">Mobile & web coordination</h3>
+            <p class="card-body">Simple mobile and web tools let users request deliveries and monitor progress without complexity.</p>
+            <div class="card-tag-row">
+              <span class="card-tag">Mobile app</span>
+              <span class="card-tag">Web dashboard</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-label">04 • Accessible & inclusive</div>
+            <h3 class="card-title">Contactless delivery for everyone</h3>
+            <p class="card-body">
+              By automating internal logistics, RoboCourier supports staff with
+              mobility limitations and reduces long walking trips across office corridors.
+            </p>
+            <div class="card-tag-row">
+              <span class="card-tag">Accessibility</span>
+              <span class="card-tag">Contactless</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-label">05 • Academic & extendable</div>
+            <h3 class="card-title">Open, modular architecture</h3>
+            <p class="card-body">Openness and modular design make the system easy to extend or adapt for teaching and small deployments.</p>
+            <div class="card-tag-row">
+              <span class="card-tag">Modular</span>
+              <span class="card-tag">Extendable</span>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card-label">06 • Insightful logs</div>
+            <h3 class="card-title">Analytics & delivery history</h3>
+            <p class="card-body">
+              Delivery records, QR verification events and robot status logs
+              feed the analytics screens, giving teams visibility into usage.
+            </p>
+            <div class="card-tag-row">
+              <span class="card-tag">Delivery history</span>
+              <span class="card-tag">System logs</span>
+              <span class="card-tag">Exportable data</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section id="how-it-works">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Delivery flow</div>
+            <h2 class="section-title">From request to confirmed handover.</h2>
+          </div>
+          <p class="section-desc">
+            A simple four-step journey for senders, receivers and the robot.
+          </p>
+        </div>
+
+        <div class="steps">
+          <article class="step">
+            <div class="step-number">1</div>
+            <h3 class="step-title">Sender creates a task</h3>
+            <p class="step-body">Sender requests a delivery via the mobile app with receiver and room info.</p>
+            <div class="step-chip">Sender · Mobile app</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">2</div>
+            <h3 class="step-title">Robot collects the payload</h3>
+            <p class="step-body">Robot collects the package and moves toward the receiver’s room.</p>
+            <div class="step-chip">Robot delivery</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">3</div>
+            <h3 class="step-title">Receiver scans to unlock</h3>
+            <p class="step-body">Receiver scans the one-time QR to unlock the box and take the item.</p>
+            <div class="step-chip">Receiver · QR check</div>
+          </article>
+
+          <article class="step">
+            <div class="step-number">4</div>
+            <h3 class="step-title">Robot returns to Initial Location</h3>
+            <p class="step-body">After handover the robot returns to idle and is ready for the next job.</p>
+            <div class="step-chip">Idle · Ready</div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery (Robot Images) -->
+    <section id="gallery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Gallery</div>
+            <h2 class="section-title">Prototype visuals</h2>
+          </div>
+          <p class="section-desc">Two states of the delivery module: open payload vs. closed lid.</p>
+        </div>
+
+        <div class="rc-gallery-grid">
+          <figure class="rc-gallery-item">
+            <img src="assets/images/robot-1.png" alt="RoboCourier carrying document (open module)">
+            <figcaption>Open module · Payload visible</figcaption>
+          </figure>
+
+          <figure class="rc-gallery-item">
+            <img src="assets/images/robot-2.png" alt="RoboCourier closed module">
+            <figcaption>Closed module · Locked state</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Demo Video -->
+<section id="demo">
+  <div class="container">
+    <div class="section-header">
+      <div>
+        <div class="section-kicker">Demo</div>
+        <h2 class="section-title">RoboCourier in action</h2>
+      </div>
+      <p class="section-desc">
+        Prototype demo showing the delivery module, movement concept and payload handling.
+      </p>
+    </div>
+
+    <div class="rc-video-card">
+      <video class="rc-video" controls playsinline preload="metadata">
+        <source src="assets/videos/demo.mp4" type="video/mp4">
+        Your browser does not support the video tag.
+      </video>
+
+      <div class="rc-video-caption">
+        Indoor delivery prototype
+      </div>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Specs -->
+    <section id="specs">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Technical specifications</div>
+            <h2 class="section-title">Hardware, software and connectivity.</h2>
+          </div>
+          <p class="section-desc">Simple hardware and reliable communication for everyday office settings.</p>
+        </div>
+
+        <div class="specs-layout">
+          <div>
+            <div class="spec-group">
+              <h4>Core hardware</h4>
+              <ul class="spec-list">
+                <li>Compact mobile robot platform</li>
+                <li>Camera for QR scanning</li>
+                <li>Secure lockbox and battery pack</li>
+              </ul>
+            </div>
+
+            <div class="spec-group">
+              <h4>Connectivity &amp; security</h4>
+              <ul class="spec-list">
+                <li>Encrypted client-server communication</li>
+                <li>Reliable logging and user authentication</li>
+                <li>Local network support for the robot and apps</li>
+              </ul>
+              <div class="spec-badge-row">
+                <span class="spec-pill">UN SDG 9 · Industry &amp; Innovation</span>
+                <span class="spec-pill">UN SDG 11 · Sustainable Cities</span>
+              </div>
+            </div>
+          </div>
+
+          <aside class="spec-panel">
+            <div class="spec-panel-orbit"></div>
+            <div class="spec-panel-orbit"></div>
+            <div class="spec-panel-title">System at a glance</div>
+            <div class="spec-panel-main">
+              Robot · Backend · Apps — a single, coordinated system.
+            </div>
+            <div class="spec-panel-grid">
+              <div class="spec-panel-item">
+                <strong>Personas</strong>
+                Academic staff as senders &amp; receivers, IT / ops as admins.
+              </div>
+              <div class="spec-panel-item">
+                <strong>Use cases</strong>
+                Document &amp; small-item deliveries within campuses, labs and offices.
+              </div>
+              <div class="spec-panel-item">
+                <strong>Safety</strong>
+                SLAM-based obstacle avoidance, secure lockbox, controlled map.
+              </div>
+              <div class="spec-panel-item">
+                <strong>Scalability</strong>
+                Modular design enables future multi-robot setups.
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Impact -->
+    <section id="impact">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Impact</div>
+            <h2 class="section-title">Time saved, errors reduced, workflows stabilized.</h2>
+          </div>
+          <p class="section-desc">RoboCourier saves staff time by handling routine internal deliveries reliably and safely.</p>
+        </div>
+
+        <div class="impact-grid">
+          <div class="impact-highlight">
+            <h3>Economic &amp; workplace benefits</h3>
+            <p>
+              Delegating runs to a robot preserves focus, reduces context-switching
+              and removes coordination overhead.
+            </p>
+            <div class="impact-metrics">
+              <div class="metric"><strong>Fewer interruptions</strong> Staff stay at their desks.</div>
+              <div class="metric"><strong>Lower errors</strong> Clear logs reduce lost documents.</div>
+              <div class="metric"><strong>Stable workflows</strong> Predictable timing for approvals.</div>
+            </div>
+          </div>
+
+          <div>
+            <ul class="impact-list">
+              <li>
+                <span class="impact-bullet"></span>
+                <span>
+                  <strong>Manufacturable &amp; maintainable.</strong>
+                  Off-the-shelf components + 3D-printed box options.
+                </span>
+              </li>
+              <li>
+                <span class="impact-bullet"></span>
+                <span>
+                  <strong>Sustainable by design.</strong>
+                  Rechargeable batteries and modular parts extend lifetime.
+                </span>
+              </li>
+              <li>
+                <span class="impact-bullet"></span>
+                <span>
+                  <strong>Ethical &amp; safe.</strong>
+                  Privacy-aware logs, secure lock, safe human–robot interaction.
+                </span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container footer-inner">
+      <div>RoboCourier · Indoor Delivery Robot — Academic project overview.</div>
+      <div class="footer-links">
+        <a href="#overview">Overview</a>
+        <a href="#features">Features</a>
+        <a href="#specs">Tech specs</a>
+        <a href="#docs">Documentation</a>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>

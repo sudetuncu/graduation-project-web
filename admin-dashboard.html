@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Admin Panel — RoboCourier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script src="/assets/js/admin-dashboard.js" defer></script>
+</head>
+<body class="theme-light">
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark">
+          <div class="logo-inner">RC</div>
+        </div>
+        <div>
+          <div class="logo-text-main">RoboCourier</div>
+          <div class="logo-text-sub">Smart Delivery Robot</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html#overview" class="nav-link">Overview</a>
+        <a href="index.html#features" class="nav-link">Key features</a>
+        <a href="index.html#how-it-works" class="nav-link">How it works</a>
+        <a href="index.html#specs" class="nav-link">Tech specs</a>
+        <a href="index.html#impact" class="nav-link">Impact</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="#" id="logoutBtn" class="nav-link">Logout</a>
+      </nav>
+
+      <!-- Admin CTA removed from nav (dashboard already restricted) -->
+
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <div class="section-kicker">Administration</div>
+          <h2 class="section-title">Dashboard</h2>
+        </div>
+        <p class="section-desc">Manage deliveries, robots and system status</p>
+      </div>
+
+      <div class="feature-grid" style="margin-bottom: 2rem;">
+        <article class="card">
+          <div class="card-label">Deliveries</div>
+          <h3 class="card-title">Active</h3>
+          <p class="card-body">3 ongoing tasks</p>
+        </article>
+        <article class="card">
+          <div class="card-label">Requests</div>
+          <h3 class="card-title">Pending</h3>
+          <p class="card-body">5 waiting approval</p>
+        </article>
+        <article class="card">
+          <div class="card-label">Robot</div>
+          <h3 class="card-title">Status</h3>
+          <p class="card-body">Online • Battery 86%</p>
+        </article>
+      </div>
+
+      <div class="impact-grid" style="margin-bottom: 2rem;">
+        <article class="card">
+          <div class="card-label">Latest Requests</div>
+          <div class="card-body">
+            <p>#1845 — Room 305 → Awaiting QR</p>
+            <p>#1844 — Room 210 → Navigating</p>
+            <p>#1843 — Room 112 → Delivered</p>
+          </div>
+          <div class="card-tag-row">
+            <span class="card-tag">Queue</span>
+            <span class="card-tag">Logs</span>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-label">Quick actions</div>
+          <div class="card-body">
+            <p>Common admin operations</p>
+          </div>
+          <div class="hero-actions">
+            <a href="#" id="logoutBtn2" class="btn-ghost">Logout</a>
+            <a href="#" class="btn-primary">Refresh</a>
+          </div>
+        </article>
+      </div>
+
+    </div>
+  </section>
+</body>
+</html>

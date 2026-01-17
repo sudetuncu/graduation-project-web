@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RoboCourier – Admin Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <style>
+    .error-message {
+      background: #ef4444;
+      color: white;
+      padding: 12px;
+      border-radius: 6px;
+      margin-bottom: 16px;
+      display: none;
+    }
+    .error-message.show {
+      display: block;
+    }
+    .loading {
+      opacity: 0.6;
+      pointer-events: none;
+    }
+  </style>
+</head>
+<body class="theme-light">
+<div class="page">
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark">
+          <div class="logo-inner">RC</div>
+        </div>
+        <div>
+          <div class="logo-text-main">RoboCourier</div>
+          <div class="logo-text-sub">Admin Portal</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html#overview" class="nav-link">Overview</a>
+        <a href="index.html#features" class="nav-link">Features</a>
+        <a href="index.html#specs" class="nav-link">Tech specs</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="admin.html" class="nav-link">Admin</a>
+      </nav>
+
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section id="admin">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Admin portal</div>
+            <h2 class="section-title">Sign in to the RoboCourier dashboard.</h2>
+          </div>
+          <p class="section-desc">
+            Only one admin can be logged in at a time. If another admin is already logged in, you'll need to wait.
+          </p>
+        </div>
+
+        <div class="admin-layout">
+          <div class="admin-card">
+            <h3 class="admin-title">Admin login</h3>
+            <p class="admin-subtitle">
+              Enter your credentials to access the control panel.
+            </p>
+
+            <div id="errorMessage" class="error-message"></div>
+
+            <form id="loginForm" class="admin-form">
+              <div class="form-group">
+                <label for="admin-email">Email</label>
+                <input
+                  type="email"
+                  id="admin-email"
+                  name="email"
+                  placeholder="admin@robocourier.io"
+                  required
+                  autocomplete="email"
+                />
+              </div>
+
+              <div class="form-group">
+                <label for="admin-password">Password</label>
+                <input
+                  type="password"
+                  id="admin-password"
+                  name="password"
+                  placeholder="••••••••"
+                  required
+                  autocomplete="current-password"
+                />
+              </div>
+
+              <div class="form-row">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="remember" name="remember" />
+                  <span>Remember me on this device</span>
+                </label>
+
+                <a href="#" class="admin-link">Forgot password?</a>
+              </div>
+
+              <button type="submit" class="btn-primary admin-submit" id="submitBtn">
+                Sign in
+              </button>
+
+              <p class="admin-hint">
+                🔒 Single admin access - Only one admin session allowed at a time
+              </p>
+            </form>
+          </div>
+
+          <div class="admin-side">
+            <h4>Security Features</h4>
+            <ul class="admin-list">
+              <li>🔐 Single admin access - prevents concurrent sessions</li>
+              <li>⏱️ 8-hour session timeout for security</li>
+              <li>🍪 Secure HttpOnly cookies</li>
+              <li>🔑 HMAC-signed session tokens</li>
+            </ul>
+
+            <h4 style="margin-top: 24px;">Admin Privileges</h4>
+            <ul class="admin-list">
+              <li>Monitor all robots and delivery status</li>
+              <li>View delivery logs and analytics</li>
+              <li>Configure rooms and access rules</li>
+              <li>Manage system settings</li>
+            </ul>
+
+            <div class="admin-badge-row">
+              <span class="admin-badge">Role: Admin</span>
+              <span class="admin-badge">Secure • HTTPS</span>
+              <span class="admin-badge">Single Session</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>RoboCourier · Admin Portal</div>
+      <div class="footer-links">
+        <a href="index.html#overview">Back to main site</a>
+      </div>
+    </div>
+  </footer>
+</div>
+
+<script>
+document.getElementById('loginForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  
+  const form = e.target;
+  const submitBtn = document.getElementById('submitBtn');
+  const errorMessage = document.getElementById('errorMessage');
+  
+  // Form verilerini al
+  const formData = new FormData(form);
+  const data = {
+    email: formData.get('email'),
+    password: formData.get('password')
+  };
+  
+  // UI durumunu güncelle
+  submitBtn.textContent = 'Signing in...';
+  submitBtn.classList.add('loading');
+  errorMessage.classList.remove('show');
+  
+  try {
+    const response = await fetch('/api/admin/login', {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+      },
+      body: JSON.stringify(data),
+    });
+    
+    if (response.ok) {
+      // Başarılı giriş
+      window.location.href = '/admin-dashboard.html';
+    } else {
+      // Hata durumları
+      const text = await response.text();
+      let errorMsg = 'Login failed. Please try again.';
+      
+      if (response.status === 409) {
+        errorMsg = '⚠️ Another admin is already logged in. Please wait until they log out.';
+      } else if (response.status === 401) {
+        errorMsg = '❌ Invalid email or password. Please check your credentials.';
+      } else if (response.status === 400) {
+        errorMsg = '⚠️ Please fill in all required fields.';
+      }
+      
+      errorMessage.textContent = errorMsg;
+      errorMessage.classList.add('show');
+      
+      // Şifreyi temizle
+      form.querySelector('[name="password"]').value = '';
+    }
+  } catch (error) {
+    console.error('Login error:', error);
+    errorMessage.textContent = '🔴 Connection error. Please check your internet connection and try again.';
+    errorMessage.classList.add('show');
+  } finally {
+    submitBtn.textContent = 'Sign in';
+    submitBtn.classList.remove('loading');
+  }
+});
+
+// Enter tuşu ile submit
+document.querySelectorAll('#admin-email, #admin-password').forEach(input => {
+  input.addEventListener('keypress', (e) => {
+    if (e.key === 'Enter') {
+      e.preventDefault();
+      document.getElementById('loginForm').dispatchEvent(new Event('submit'));
+    }
+  });
+});
+
+// Sayfa yüklendiğinde session kontrolü
+window.addEventListener('load', async () => {
+  try {
+    const response = await fetch('/api/me');
+    if (response.ok) {
+      const data = await response.json();
+      if (data.user && data.user.role === 'admin') {
+        // Zaten giriş yapmış, dashboard'a yönlendir
+        window.location.href = '/admin-dashboard.html';
+      }
+    }
+  } catch (error) {
+    console.log('No active session');
+  }
+});
+</script>
+</body>
+</html>

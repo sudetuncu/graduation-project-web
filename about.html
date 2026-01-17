@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About — RoboCourier</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/css/styles.css">
+</head>
+<body class="theme-light">
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark">
+          <div class="logo-inner">RC</div>
+        </div>
+        <div>
+          <div class="logo-text-main">RoboCourier</div>
+          <div class="logo-text-sub">Smart Delivery Robot</div>
+        </div>
+      </div>
+
+      <nav class="nav-links">
+        <a href="index.html#overview" class="nav-link">Overview</a>
+        <a href="index.html#features" class="nav-link">Key features</a>
+        <a href="index.html#how-it-works" class="nav-link">How it works</a>
+        <a href="index.html#specs" class="nav-link">Tech specs</a>
+        <a href="index.html#impact" class="nav-link">Impact</a>
+        <!-- Admin link removed from public nav -->
+      </nav>
+      <!-- Admin CTA removed from public nav -->
+
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <section class="section" id="overview">
+    <div class="container">
+      <h2 class="section-title">Overview</h2>
+      <p class="section-subtitle">Automating internal deliveries in modern offices</p>
+      <p>The RoboCourier Project automates short, indoor deliveries inside offices and institutions so staff can focus on higher-value work. It pairs a compact delivery robot with mobile and web tools so users can request, track and confirm deliveries securely and without direct contact.</p>
+      <p>RoboCourier is a simple, integrated solution made up of:</p>
+      <ul style="color:#a0aec0">
+        <li>A mobile app for senders and receivers</li>
+        <li>A small autonomous delivery robot that navigates indoor spaces</li>
+        <li>An easy-to-use web dashboard for monitoring and management</li>
+      </ul>
+      <p>These pieces work together to improve office efficiency and simplify routine internal logistics.</p>
+    </div>
+  </section>
+
+  <section class="section" id="purpose">
+    <div class="container">
+      <h2 class="section-title">Purpose</h2>
+      <p class="section-subtitle">Aim & Objectives</p>
+      <p>The main purpose of RoboCourier is to address the lack of automation in internal logistics within workplaces. Routine delivery tasks such as document or package transfers often cause workflow interruptions and time loss. RoboCourier aims to replace these manual efforts with a smart robot that performs deliveries securely and efficiently.</p>
+      <p>This project aligns directly with the United Nations Sustainable Development Goals (UN SDG 9 – Industry, Innovation, and Infrastructure) and (UN SDG 11 – Sustainable Cities and Communities) by:</p>
+      <ul style="color:#a0aec0">
+        <li>Promoting technological innovation and digital transformation in workplaces</li>
+        <li>Supporting energy-efficient and sustainable smart-building systems</li>
+        <li>Enhancing accessibility for individuals with limited mobility</li>
+      </ul>
+      <p>By integrating robotics, IoT connectivity, and digital interfaces, RoboCourier contributes to smarter, greener, and more inclusive office ecosystems.</p>
+    </div>
+  </section>
+
+  <section class="section" id="problems">
+    <div class="container">
+      <h2 class="section-title">Problems Addressed</h2>
+      <p class="section-subtitle">Pain points and constraints</p>
+      <ul style="color:#a0aec0">
+        <li>Manual delivery tasks that interrupt employee productivity</li>
+        <li>Workflow inefficiency in medium or large offices</li>
+        <li>Repetitive, low-value labor increasing operational costs</li>
+        <li>Accessibility limitations for individuals with mobility impairments</li>
+        <li>Absence of cost-effective automation solutions for small-scale office environments</li>
+      </ul>
+      <p>RoboCourier solves these by introducing a modular and affordable single-floor delivery robot that navigates, verifies deliveries via QR, and records all data centrally for monitoring.</p>
+    </div>
+  </section>
+
+  <section class="section" id="aim">
+    <div class="container">
+      <h2 class="section-title">Aim</h2>
+      <p class="section-subtitle">Technical objectives</p>
+      <p>The aim of RoboCourier is to provide a reliable, secure and easy-to-deploy indoor delivery service that teams can use day-to-day. It focuses on accurate navigation, safe handover, and a simple user experience rather than complex technical setup.</p>
+    </div>
+  </section>
+
+  <section class="section" id="comparison">
+    <div class="container">
+      <h2 class="section-title">Comparative Analysis</h2>
+      <p class="section-subtitle">Similar systems and differentiation</p>
+      <p>Several indoor delivery robots exist in the commercial and research domains, including Keenon Robotics’ Peanut Delivery Robot, Servi Autonomous Service Robot, and TurtleBot-based academic prototypes. While these systems perform general delivery or hospitality tasks, they are primarily designed for large-scale environments such as restaurants, hospitals, or warehouses, often containing advanced multi-floor navigation, high-cost hardware, or complex sensor systems.</p>
+      <p>These robots present limitations when applied to single-floor office environments. Most commercial robots are:</p>
+      <ul style="color:#a0aec0">
+        <li>Overpowered and costly for small/medium offices</li>
+        <li>Not optimized for micro-deliveries (documents, small materials)</li>
+        <li>Lacking fine-grained QR-verified authentication for secure handover</li>
+        <li>Not designed to integrate with office-specific digital workflows</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="differences">
+    <div class="container">
+      <h2 class="section-title">Key Differences</h2>
+      <p class="section-subtitle">What makes RoboCourier unique</p>
+      <ul style="color:#a0aec0">
+        <li><strong>Single-floor optimization</strong>: avoids elevator/multi-floor complexity for a faster, controllable MVP</li>
+        <li><strong>QR-based secure delivery verification</strong>: one-time authentication for traceable handovers</li>
+        <li><strong>Tight mobile–robot–web integration</strong>: full digital ecosystem for senders/receivers/admins</li>
+        <li><strong>Cost-effective academic framework</strong>: built on TurtleBot3, Raspberry Pi, and open-source ROS</li>
+        <li><strong>Targeted for micro-logistics</strong>: tailored for document-size, small-item deliveries</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="summary">
+    <div class="container">
+      <h2 class="section-title">Final Summary</h2>
+      <p class="section-subtitle">Compact, modular, and secure</p>
+      <p>RoboCourier differs from existing robots by being low-cost, modular, academically extendable, designed specifically for single-floor office environments, and providing secure QR-verified deliveries integrated with a cohesive digital workflow.</p>
+    </div>
+  </section>
+</body>
+</html>

@@ -1,0 +1,59 @@
+[
+  {
+    "id": 1,
+    "name": "SUDE TUNCU",
+    "email": "sudetuncu88@gmail.com",
+    "password_hash": "54a888cf17cbdf3319efeb9915e8fe633931384fc9864fca0baca196316367d1fcf1385ac3ed2ed4714509bbd1cf0eefbc9d3ee096be351ed4ea19c4108efc59",
+    "password_salt": "ef27f72dd29cb7a1b7f367d14e64a864",
+    "role": "user"
+  },
+  {
+    "id": 2,
+    "name": "SUDE TUNCU",
+    "email": "sudetuncu88@gmail.com",
+    "password_hash": "0b519ad63c96a61777b7b7dab036fc614c52ac2b63d24e43b706f0254d27e3610618182ecfc29ca4c0646e866e8ee1e191c0b1c3a631ad4f4cffa48bf2f00f0f",
+    "password_salt": "bd50d192ec7ca6872dac84c37be7bfda",
+    "role": "user"
+  },
+  {
+    "id": 3,
+    "name": "SUDE TUNCU",
+    "email": "sudetuncu35@gmail.com",
+    "password_hash": "b5ba3a41001f9f60eb795cbed2ff0ff3bc6cb617682b570f774e8f7f32aafb76191e5de4e203f35e3b388efb6b7d22b1b67ce9e26a1029ce4aa183517a4dbb4d",
+    "password_salt": "feb2368fe931ee31d3f3225127693922",
+    "role": "user"
+  },
+  {
+    "id": 4,
+    "full_name": "ezgi aynal",
+    "email": "ea@gmail.com",
+    "password_hash": "$2b$10$AKE8FEjOPH3MDdvQTQLpG.NcQMPozkpb/j8K2v76.dZqgScIXBl0i",
+    "phone_number": null,
+    "role": "sender",
+    "is_active": true,
+    "created_at": "2025-12-24T11:46:00.903Z",
+    "updated_at": "2025-12-24T11:46:00.903Z"
+  },
+  {
+    "id": 5,
+    "full_name": "ezgi aynal",
+    "email": "ea@gmail.com",
+    "password_hash": "$2b$10$joz7xWt4dyHt0lNnVNCMSuyDl.KfpWTgVFtz0vmtKiyVUDfVsv8py",
+    "phone_number": null,
+    "role": "sender",
+    "is_active": true,
+    "created_at": "2025-12-24T11:46:10.818Z",
+    "updated_at": "2025-12-24T11:46:10.818Z"
+  },
+  {
+    "id": 6,
+    "full_name": "SUDE TUNCU",
+    "email": "sudetuncu80@gmail.com",
+    "password_hash": "$2b$10$gdS6CryGiMldWpEqlTNco.CzSloVOAvphCACeif7WKIg2uekSt7HG",
+    "phone_number": null,
+    "role": "sender",
+    "is_active": true,
+    "created_at": "2026-01-01T16:25:05.935Z",
+    "updated_at": "2026-01-01T16:25:05.935Z"
+  }
+]

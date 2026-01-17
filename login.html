@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RoboCourier – User Login</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/login.js" defer></script>
+  <script src="assets/js/register.js" defer></script>
+</head>
+<body class="theme-light">
+<div class="page">
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark"><div class="logo-inner">RC</div></div>
+        <div>
+          <div class="logo-text-main">RoboCourier</div>
+          <div class="logo-text-sub">User Portal</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html#overview" class="nav-link">Overview</a>
+        <a href="index.html#features" class="nav-link">Features</a>
+        <a href="index.html#specs" class="nav-link">Tech specs</a>
+        <a href="login.html" class="nav-link">Login</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">User portal</div>
+            <h2 class="section-title">Sign in to your account.</h2>
+          </div>
+          <p class="section-desc">Use your email and password to access the dashboard.</p>
+        </div>
+
+        <div class="feature-grid" style="grid-template-columns: repeat(2, minmax(0, 1fr)); max-width: 980px; margin: 0 auto;">
+          <article class="card">
+            <h3 class="card-title">Login</h3>
+            <form id="loginForm" class="admin-form">
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="password">Password</label>
+                <input type="password" id="password" name="password" placeholder="••••••••" required autocomplete="current-password" />
+              </div>
+              <button type="submit" class="btn-primary admin-submit">Sign in</button>
+              <div id="loginStatus" style="margin-top: 0.6rem; font-size: 0.85rem;"></div>
+            </form>
+          </article>
+          <article class="card" id="register-card">
+            <h3 class="card-title">Register</h3>
+            <form id="registerForm" class="admin-form">
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="register-email">Email</label>
+                <input type="email" id="register-email" name="email" placeholder="you@example.com" required autocomplete="email" />
+              </div>
+              <div class="form-group">
+                <label for="register-password">Password</label>
+                <input type="password" id="register-password" name="password" placeholder="At least 8 characters" required autocomplete="new-password" />
+              </div>
+              <div class="form-group">
+                <label for="confirm">Confirm password</label>
+                <input type="password" id="confirm" name="confirm" placeholder="Repeat password" required autocomplete="new-password" />
+              </div>
+              <button type="submit" class="btn-primary admin-submit">Sign up</button>
+              <div id="registerStatus" style="margin-top: 0.6rem; font-size: 0.85rem;"></div>
+            </form>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <div>RoboCourier · User Portal</div>
+      <div class="footer-links">
+        <a href="index.html#overview">Back to main site</a>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
+

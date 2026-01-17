@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>RoboCourier – User Dashboard</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <script src="assets/js/user-dashboard.js" defer></script>
+</head>
+<body class="theme-light">
+<div class="page">
+  <header>
+    <div class="container nav">
+      <div class="logo">
+        <div class="logo-mark"><div class="logo-inner">RC</div></div>
+        <div>
+          <div class="logo-text-main">RoboCourier</div>
+          <div class="logo-text-sub">User Dashboard</div>
+        </div>
+      </div>
+      <nav class="nav-links">
+        <a href="index.html#overview" class="nav-link">Overview</a>
+        <a href="index.html#features" class="nav-link">Features</a>
+        <a href="index.html#specs" class="nav-link">Tech specs</a>
+        <a href="login.html" class="nav-link">Login</a>
+        <a href="#" id="logoutBtn" class="nav-link">Logout</a>
+      </nav>
+      <button class="nav-toggle" aria-label="Open navigation">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-kicker">Welcome</div>
+            <h2 class="section-title">Hello, <span id="userName">user</span></h2>
+          </div>
+          <p class="section-desc">Your account is signed in. Manage your deliveries and settings.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="card">
+            <div class="card-label">Account</div>
+            <h3 class="card-title">Session</h3>
+            <p class="card-body">You can sign out anytime.</p>
+            <div class="hero-actions">
+              <a href="#" id="logoutBtn2" class="btn-primary">Sign out</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="card-label">Status</div>
+            <h3 class="card-title">Robot</h3>
+            <p class="card-body">Online</p>
+          </article>
+          <article class="card">
+            <div class="card-label">Deliveries</div>
+            <h3 class="card-title">Recent</h3>
+            <p class="card-body">No recent deliveries</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>
+</body>
+</html>
