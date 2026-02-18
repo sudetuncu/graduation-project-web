@@ -356,8 +356,20 @@ app.get('/admin-dashboard.html', requireAuth('admin'), (req, res) => {
   res.sendFile(path.join(__dirname, 'admin-dashboard.html'));
 });
 
+
 app.get('/user-dashboard.html', requireAuth(), (req, res) => {
   res.sendFile(path.join(__dirname, 'user-dashboard.html'));
+});
+
+// -------------------- ADMIN ROBOT STATUS API --------------------
+app.get('/api/admin/robot-status', requireAuth('admin'), async (req, res) => {
+  if (!pool) return res.status(500).json({ ok: false, error: 'DB bağlantısı yok' });
+  try {
+    const { rows } = await pool.query('SELECT id, delivery_id, event_type, event_data, created_at FROM delivery_events ORDER BY created_at DESC LIMIT 100');
+    res.json({ ok: true, events: rows });
+  } catch (e) {
+    res.status(500).json({ ok: false, error: e.message });
+  }
 });
 
 // -------------------- START SERVER --------------------
